@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --color-natural: #F8F8F4;
+  --color-indigo: #293F43;
+  --color-terracotta: #B65E43;
+  --color-saffron: #D4A94E;
+  --color-leaf: #596B54;
+  --color-charcoal: #282923;
+  --color-softgrey: #E9EAE4;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-label: var(--font-manrope), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F8F4;
+    color: #282923;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    background-color: #F8F8F4;
+    color: #282923;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Reusable Editorial Typography System */
+.type-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(3.5rem, 7vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+
+.type-section {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.type-subheading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
+.type-body {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.1vw, 1.125rem);
+  line-height: 1.65;
+}
+
+.type-label {
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.type-nav {
+  font-family: var(--font-label);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.type-btn {
+  font-family: var(--font-label);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+/* Custom cursor only on fine-pointer desktop when JS activates it */
+@media (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+
+  html.has-custom-cursor input,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor select {
+    cursor: text !important;
+  }
+}
+
+/* Minimal editorial scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F8F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #293F43;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B65E43;
+}

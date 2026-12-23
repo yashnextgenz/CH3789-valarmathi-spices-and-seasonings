@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 58" fill="none">
+  <g transform="translate(2, 5) scale(0.76)">
+    <path
+      d="M11 9L24.5 47.5C26 51.8 31.5 51.8 33 47.5L42.5 18C44.5 11.8 49 10.5 54 11.5C50 15.5 51.5 21 57.5 24.5L64.5 28.5C70 31.8 71.5 39 67.5 45C63.5 51 54 52 47.5 47.5C44.5 45.5 42.5 42.5 41.8 39"
+      stroke="#F8F8F4"
+      stroke-width="7.6"
+      stroke-linecap="butt"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M66.5 44.5C70.5 50.5 79 52 85.5 48C92 44 93.5 35.5 88.5 29.5C86.2 26.8 83 25 79.5 23.5"
+      stroke="#F8F8F4"
+      stroke-width="7.6"
+      stroke-linecap="butt"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M71.5 9C71.2 15.5 74.2 20.5 80.5 23"
+      stroke="#D4A94E"
+      stroke-width="7.6"
+      stroke-linecap="butt"
+    />
+  </g>
+  <text
+    x="90"
+    y="30"
+    fill="#F8F8F4"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="21"
+    font-weight="600"
+    letter-spacing="2"
+  >
+    VALARMATHI
+  </text>
+  <text
+    x="90"
+    y="45"
+    fill="#D4A94E"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="9.5"
+    font-weight="600"
+    letter-spacing="2.4"
+  >
+    SPICES AND SEASONINGS
+  </text>
+</svg>
