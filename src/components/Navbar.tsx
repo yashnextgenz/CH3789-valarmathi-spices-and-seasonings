@@ -95,16 +95,7 @@ export function Navbar() {
           </Link>
         </div>
 
-        <div className="flex items-center gap-2.5 lg:hidden">
-          <Link
-            href={pathname === "/" ? "/#enquiry-form" : "/contact"}
-            className="type-btn inline-flex h-9 items-center gap-1.5 whitespace-nowrap border border-[#293F43] bg-[#293F43] px-3.5 text-[11px] text-[#F8F8F4] transition-colors hover:border-[#B65E43] hover:bg-[#B65E43] active:bg-[#B65E43]"
-          >
-            <span>Bulk Quote</span>
-            <span aria-hidden="true" className="text-[#D4A94E]">
-              &rarr;
-            </span>
-          </Link>
+        <div className="flex items-center lg:hidden">
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
