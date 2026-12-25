@@ -40,10 +40,10 @@ export function PageHero({
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column */}
           <div className="relative z-10 lg:col-span-7">
-            <p className="type-label text-[#B65E43]">{eyebrow}</p>
+            <p className="type-label text-[#D67438]">{eyebrow}</p>
             <h1 className="type-section mt-3 font-semibold text-[#293F43]">
               {titlePrefix}{" "}
-              <span className="italic font-normal text-[#B65E43]">
+              <span className="italic font-normal text-[#D67438]">
                 {titleItalic}
               </span>
             </h1>
@@ -59,7 +59,7 @@ export function PageHero({
                 <Link
                   href={ctaHref}
                   data-cursor="button"
-                  className="type-btn group inline-flex h-11 items-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] transition-colors hover:bg-[#B65E43]"
+                  className="type-btn group inline-flex h-11 items-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] transition-colors hover:bg-[#D67438]"
                 >
                   <span>{ctaLabel}</span>
                   <span

@@ -128,11 +128,7 @@ export function Footer() {
                 </span>
               </address>
 
-              <div className="flex flex-wrap items-center justify-between gap-3 pt-1 md:block md:space-y-3 md:pt-0">
-                <p className="text-[11px] tracking-wider text-[#F8F8F4]/65 md:text-xs">
-                  GSTIN: {COMPANY_INFO.gstin}
-                </p>
-
+              <div className="pt-1 md:pt-0">
                 <a
                   href={buildWhatsAppUrl()}
                   target="_blank"

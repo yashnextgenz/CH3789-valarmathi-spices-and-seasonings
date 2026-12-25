@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "919944658869";
+export const WHATSAPP_NUMBER = "919994448869";
 
 export interface WhatsAppEnquiryParams {
   product?: string;

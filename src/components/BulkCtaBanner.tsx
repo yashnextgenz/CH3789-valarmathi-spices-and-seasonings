@@ -29,7 +29,7 @@ export function BulkCtaBanner() {
           <Link
             href="/#enquiry-form"
             data-cursor="button"
-            className="type-btn group inline-flex h-12 w-full items-center justify-center gap-2 bg-[#B65E43] px-7 text-white transition-colors hover:bg-[#D4A94E] hover:text-[#282923] sm:w-auto"
+            className="type-btn group inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D67438] px-7 text-white transition-colors hover:bg-[#D4A94E] hover:text-[#282923] sm:w-auto"
           >
             <span>Request a Bulk Quote</span>
             <span

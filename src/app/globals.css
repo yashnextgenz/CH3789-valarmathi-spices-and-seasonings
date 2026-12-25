@@ -3,7 +3,7 @@
 @theme {
   --color-natural: #F8F8F4;
   --color-indigo: #293F43;
-  --color-terracotta: #B65E43;
+  --color-terracotta: #D67438;
   --color-saffron: #D4A94E;
   --color-leaf: #596B54;
   --color-charcoal: #282923;
@@ -113,5 +113,5 @@
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #B65E43;
+  background: #D67438;
 }

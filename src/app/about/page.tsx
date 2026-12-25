@@ -8,7 +8,7 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Valarmathi Spices and Seasonings (VSS) — our farmer-based turmeric sourcing, buyer-specific processing, and domestic B2B supply model across India.",
+    "Valarmathi Spices and Seasonings (VSS) â€” our farmer-based turmeric sourcing, buyer-specific processing, and domestic B2B supply model across India.",
   alternates: { canonical: "/about" },
 };
 
@@ -23,7 +23,7 @@ export default function AboutPage() {
         imageSrc="/images/sourcing-farm.jpg"
         imageAlt="Indian farmer hands holding freshly harvested golden turmeric rhizomes"
         annotationLabel="01 / OUR FOCUS"
-        annotationText="Farmer Sourcing · Domestic B2B Supply"
+        annotationText="Farmer Sourcing Â· Domestic B2B Supply"
         ctaLabel="Explore Our Products"
         ctaHref="/products"
       />
@@ -31,7 +31,7 @@ export default function AboutPage() {
       <section className="bg-[#F8F8F4] py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="space-y-5 lg:col-span-5">
-            <p className="type-label text-[#B65E43]">01 / Business Focus</p>
+            <p className="type-label text-[#D67438]">01 / Business Focus</p>
             <h2 className="type-subheading font-semibold text-[#293F43]">
               Turmeric Sourcing &amp; Buyer-Aligned Processing
             </h2>
@@ -65,7 +65,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 border-t border-[#293F43]/15 pt-10 lg:grid-cols-3">
             <div>
-              <span className="font-serif text-2xl font-bold text-[#B65E43]">
+              <span className="font-serif text-2xl font-bold text-[#D67438]">
                 01
               </span>
               <h3 className="mt-3 font-serif text-2xl font-bold text-[#293F43]">
@@ -80,7 +80,7 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <span className="font-serif text-2xl font-bold text-[#B65E43]">
+              <span className="font-serif text-2xl font-bold text-[#D67438]">
                 02
               </span>
               <h3 className="mt-3 font-serif text-2xl font-bold text-[#293F43]">
@@ -94,7 +94,7 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <span className="font-serif text-2xl font-bold text-[#B65E43]">
+              <span className="font-serif text-2xl font-bold text-[#D67438]">
                 03
               </span>
               <h3 className="mt-3 font-serif text-2xl font-bold text-[#293F43]">
@@ -123,7 +123,7 @@ export default function AboutPage() {
               <Link
                 href="/contact"
                 data-cursor="button"
-                className="type-btn inline-flex h-11 items-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] hover:bg-[#B65E43]"
+                className="type-btn inline-flex h-11 items-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] hover:bg-[#D67438]"
               >
                 <span>Contact VSS</span>
                 <span>&rarr;</span>
@@ -132,7 +132,7 @@ export default function AboutPage() {
                 href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="type-btn inline-flex h-11 items-center gap-2 border border-[#293F43]/30 px-6 text-[#293F43] hover:border-[#B65E43] hover:text-[#B65E43]"
+                className="type-btn inline-flex h-11 items-center gap-2 border border-[#293F43]/30 px-6 text-[#293F43] hover:border-[#D67438] hover:text-[#D67438]"
               >
                 <span>WhatsApp</span>
                 <span>&#8599;</span>

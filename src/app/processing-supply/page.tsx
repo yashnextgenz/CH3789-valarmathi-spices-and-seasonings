@@ -23,7 +23,7 @@ export default function ProcessingSupplyPage() {
         imageSrc="/images/processing-grinding.jpg"
         imageAlt="Clean stainless steel spice grinding machinery processing golden turmeric powder"
         annotationLabel="03 / PROCESS"
-        annotationText="Farmer Selection · Specification Alignment"
+        annotationText="Farmer Selection Â· Specification Alignment"
         ctaLabel="Discuss Specifications"
         ctaHref="/contact"
       />
@@ -52,7 +52,7 @@ export default function ProcessingSupplyPage() {
               </div>
 
               <div className="md:col-span-7">
-                <span className="type-label text-[#B65E43]">{item.step}</span>
+                <span className="type-label text-[#D67438]">{item.step}</span>
                 <h2 className="mt-2 font-serif text-2xl font-bold text-[#293F43] sm:text-3xl">
                   {item.title}
                 </h2>
@@ -94,7 +94,7 @@ export default function ProcessingSupplyPage() {
               </p>
               <Link
                 href="/contact"
-                className="type-btn mt-6 inline-flex items-center gap-2 border-b border-[#293F43] pb-1 text-[#293F43] hover:border-[#B65E43] hover:text-[#B65E43]"
+                className="type-btn mt-6 inline-flex items-center gap-2 border-b border-[#293F43] pb-1 text-[#293F43] hover:border-[#D67438] hover:text-[#D67438]"
               >
                 <span>Request Supply Details</span>
                 <span>&rarr;</span>

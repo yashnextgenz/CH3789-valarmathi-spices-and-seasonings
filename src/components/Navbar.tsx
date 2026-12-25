@@ -70,7 +70,7 @@ export function Navbar() {
                 {isActive && (
                   <motion.span
                     layoutId="indigo-nav-underline"
-                    className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#B65E43]"
+                    className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#D67438]"
                     transition={{ type: "spring", stiffness: 360, damping: 30 }}
                   />
                 )}
@@ -83,7 +83,7 @@ export function Navbar() {
           <Link
             href={pathname === "/" ? "/#enquiry-form" : "/contact"}
             data-cursor="button"
-            className="type-btn group inline-flex h-10 items-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#B65E43]"
+            className="type-btn group inline-flex h-10 items-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D67438]"
           >
             <span>Get a Bulk Quote</span>
             <span
@@ -99,7 +99,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-9 w-9 items-center justify-center border border-[#E9EAE4] text-[#293F43] transition-colors hover:border-[#B65E43] hover:text-[#B65E43] focus:outline-none"
+            className="inline-flex h-9 w-9 items-center justify-center border border-[#E9EAE4] text-[#293F43] transition-colors hover:border-[#D67438] hover:text-[#D67438] focus:outline-none"
             aria-expanded={mobileOpen}
             aria-label="Toggle navigation menu"
           >
@@ -128,7 +128,7 @@ export function Navbar() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`type-nav block border-b border-[#E9EAE4] py-3 text-[15px] ${isActive ? "text-[#B65E43]" : "text-[#282923]"
+                    className={`type-nav block border-b border-[#E9EAE4] py-3 text-[15px] ${isActive ? "text-[#D67438]" : "text-[#282923]"
                       }`}
                   >
                     {link.label}
@@ -139,7 +139,7 @@ export function Navbar() {
               <div className="pt-4">
                 <Link
                   href={pathname === "/" ? "/#enquiry-form" : "/contact"}
-                  className="type-btn flex h-11 w-full items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#B65E43]"
+                  className="type-btn flex h-11 w-full items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D67438]"
                 >
                   <span>Get a Bulk Quote</span>
                   <span aria-hidden="true" className="text-[#D4A94E]">

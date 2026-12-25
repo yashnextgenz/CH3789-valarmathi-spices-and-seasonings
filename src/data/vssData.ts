@@ -22,11 +22,10 @@ export const COMPANY_INFO = {
   name: "Valarmathi Spices and Seasonings",
   shortName: "VSS",
   tagline: "Connecting Indian sourcing with business requirements.",
-  primaryPhone: "+91 99446 58869",
-  primaryPhoneRaw: "+919944658869",
-  additionalPhones: ["04287-299959"],
+  primaryPhone: "+91 99944 48869",
+  primaryPhoneRaw: "+919994448869",
+  additionalPhones: ["+91 99446 58869", "04287-299959"],
   email: "valarmathispices@gmail.com",
-  gstin: "33BBSPG7464A1ZP",
   website: "www.valarmathispices.com",
   addressLines: [
     "61-D, Valarmathi Thottam,",
@@ -329,6 +328,6 @@ export const FAQ_ITEMS = [
   {
     question: "How can I enquire about product pricing?",
     answer:
-      "You can submit your product selection, required curcumin specification, and approximate quantity through our enquiry form or connect directly via WhatsApp at +91 99446 58869 or email at valarmathispices@gmail.com.",
+      "You can submit your product selection, required curcumin specification, and approximate quantity through our enquiry form or connect directly via WhatsApp at +91 99944 48869 or email at valarmathispices@gmail.com.",
   },
 ];

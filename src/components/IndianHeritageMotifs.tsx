@@ -87,11 +87,11 @@ export function BlockPrintDivider({
       className={`flex items-center gap-3 ${className}`}
       aria-hidden="true"
     >
-      <span className="h-px w-8 bg-[#B65E43]/55" />
+      <span className="h-px w-8 bg-[#D67438]/55" />
       <svg
         viewBox="0 0 20 20"
         fill="none"
-        className="h-3 w-3 text-[#B65E43]"
+        className="h-3 w-3 text-[#D67438]"
       >
         <path
           d="M10 2L13 7L18 10L13 13L10 18L7 13L2 10L7 7L10 2Z"

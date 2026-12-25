@@ -38,7 +38,7 @@ export function FloatingWidgets() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with VSS on WhatsApp"
-        className="flex items-center gap-2 border border-[#D4A94E]/60 bg-[#293F43] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.12em] text-[#F8F8F4] shadow-md transition-colors hover:bg-[#B65E43] hover:border-[#B65E43]"
+        className="flex items-center gap-2 border border-[#D4A94E]/60 bg-[#293F43] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.12em] text-[#F8F8F4] shadow-md transition-colors hover:bg-[#D67438] hover:border-[#D67438]"
       >
         <MessageCircle className="h-4 w-4 text-[#D4A94E]" />
         <span className="hidden sm:inline">WhatsApp</span>

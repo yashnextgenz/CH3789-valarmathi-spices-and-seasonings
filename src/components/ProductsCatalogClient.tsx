@@ -41,7 +41,7 @@ export function ProductsCatalogClient({
       <div className="border border-[#E9EAE4] bg-white p-6 lg:p-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
           <div>
-            <p className="type-label text-[#B65E43]">Filter by Category</p>
+            <p className="type-label text-[#D67438]">Filter by Category</p>
             <div className="mt-3 flex flex-wrap gap-2">
               {FILTERS.map((filter) => {
                 const isActive = activeFilter === filter;
@@ -53,7 +53,7 @@ export function ProductsCatalogClient({
                     className={`type-btn border px-4 py-2 transition-colors ${
                       isActive
                         ? "border-[#293F43] bg-[#293F43] text-[#F8F8F4]"
-                        : "border-[#E9EAE4] bg-[#F8F8F4] text-[#282923] hover:border-[#B65E43]"
+                        : "border-[#E9EAE4] bg-[#F8F8F4] text-[#282923] hover:border-[#D67438]"
                     }`}
                   >
                     {filter}
@@ -111,7 +111,7 @@ export function ProductsCatalogClient({
               key={product.id}
               className={`grid border bg-white lg:grid-cols-12 ${
                 isHighlighted
-                  ? "border-[#B65E43] ring-1 ring-[#B65E43]"
+                  ? "border-[#D67438] ring-1 ring-[#D67438]"
                   : "border-[#E9EAE4]"
               }`}
             >
@@ -127,7 +127,7 @@ export function ProductsCatalogClient({
               <div className="flex flex-col justify-between p-7 lg:col-span-7 lg:p-10">
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="type-label text-[#B65E43]">
+                    <span className="type-label text-[#D67438]">
                       {product.code} &mdash; {product.category}
                     </span>
                     {product.supportsCurcuminSpec && (
@@ -147,7 +147,7 @@ export function ProductsCatalogClient({
 
                   {product.availableSpecs && (
                     <div className="mt-5">
-                      <p className="type-label text-[10.5px] text-[#B65E43]">
+                      <p className="type-label text-[10.5px] text-[#D67438]">
                         Available Curcumin Specifications
                       </p>
                       <div className="mt-2 flex flex-wrap gap-2">
@@ -164,7 +164,7 @@ export function ProductsCatalogClient({
                   )}
 
                   <div className="mt-5">
-                    <p className="type-label text-[10.5px] text-[#B65E43]">
+                    <p className="type-label text-[10.5px] text-[#D67438]">
                       Business Applications
                     </p>
                     <ul className="mt-2 grid gap-1.5 text-sm text-[#282923]/75 sm:grid-cols-2">
@@ -181,7 +181,7 @@ export function ProductsCatalogClient({
                 <div className="mt-8 flex flex-col gap-3 border-t border-[#E9EAE4] pt-6 sm:flex-row">
                   <Link
                     href={contactHref}
-                    className="type-btn inline-flex h-11 flex-1 items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#B65E43]"
+                    className="type-btn inline-flex h-11 flex-1 items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D67438]"
                   >
                     <span>Enquire About {product.name}</span>
                     <span>&rarr;</span>

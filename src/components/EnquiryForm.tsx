@@ -198,7 +198,7 @@ export function EnquiryForm({
           {/* Left Column */}
           <div className="space-y-8 lg:col-span-5">
             <div>
-              <p className="type-label text-[#B65E43]">Contact VSS</p>
+              <p className="type-label text-[#D67438]">Contact VSS</p>
               <h2
                 id="enquiry-heading"
                 className="type-section mt-3 font-semibold text-[#293F43]"
@@ -214,21 +214,18 @@ export function EnquiryForm({
                 <p className="mt-1 font-serif text-xl font-semibold text-[#293F43]">
                   {COMPANY_INFO.name}
                 </p>
-                <p className="mt-1 text-xs font-medium tracking-wider text-[#596B54]">
-                  GSTIN: {COMPANY_INFO.gstin}
-                </p>
               </div>
 
               <div>
                 <p className="type-label text-[#282923]/55">Phone</p>
                 <a
                   href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                  className="mt-1 block text-base font-medium text-[#293F43] hover:text-[#B65E43]"
+                  className="mt-1 block text-base font-medium text-[#293F43] hover:text-[#D67438]"
                 >
                   {COMPANY_INFO.primaryPhone}
                 </a>
                 <p className="mt-0.5 text-xs text-[#282923]/60">
-                  {COMPANY_INFO.additionalPhones.join(" · ")}
+                  {COMPANY_INFO.additionalPhones.join(" Â· ")}
                 </p>
               </div>
 
@@ -236,7 +233,7 @@ export function EnquiryForm({
                 <p className="type-label text-[#282923]/55">Email</p>
                 <a
                   href={`mailto:${COMPANY_INFO.email}`}
-                  className="mt-1 block font-medium text-[#293F43] hover:text-[#B65E43]"
+                  className="mt-1 block font-medium text-[#293F43] hover:text-[#D67438]"
                 >
                   {COMPANY_INFO.email}
                 </a>
@@ -322,7 +319,7 @@ export function EnquiryForm({
                 <button
                   type="button"
                   onClick={() => setSubmitted(false)}
-                  className="text-xs font-medium text-[#B65E43] underline underline-offset-4"
+                  className="text-xs font-medium text-[#D67438] underline underline-offset-4"
                 >
                   Edit enquiry details
                 </button>
@@ -335,7 +332,7 @@ export function EnquiryForm({
                       htmlFor={`${id}-name`}
                       className="type-label block text-[#282923]"
                     >
-                      Name <span className="text-[#B65E43]">*</span>
+                      Name <span className="text-[#D67438]">*</span>
                     </label>
                     <input
                       id={`${id}-name`}
@@ -348,7 +345,7 @@ export function EnquiryForm({
                       className={inputClass}
                     />
                     {errors.name && (
-                      <p className="mt-1 flex items-center gap-1 text-xs text-[#B65E43]">
+                      <p className="mt-1 flex items-center gap-1 text-xs text-[#D67438]">
                         <AlertCircle className="h-3.5 w-3.5" />
                         {errors.name}
                       </p>
@@ -360,7 +357,7 @@ export function EnquiryForm({
                       htmlFor={`${id}-company`}
                       className="type-label block text-[#282923]"
                     >
-                      Company <span className="text-[#B65E43]">*</span>
+                      Company <span className="text-[#D67438]">*</span>
                     </label>
                     <input
                       id={`${id}-company`}
@@ -376,7 +373,7 @@ export function EnquiryForm({
                       className={inputClass}
                     />
                     {errors.company && (
-                      <p className="mt-1 flex items-center gap-1 text-xs text-[#B65E43]">
+                      <p className="mt-1 flex items-center gap-1 text-xs text-[#D67438]">
                         <AlertCircle className="h-3.5 w-3.5" />
                         {errors.company}
                       </p>
@@ -390,7 +387,7 @@ export function EnquiryForm({
                       htmlFor={`${id}-phone`}
                       className="type-label block text-[#282923]"
                     >
-                      Mobile <span className="text-[#B65E43]">*</span>
+                      Mobile <span className="text-[#D67438]">*</span>
                     </label>
                     <input
                       id={`${id}-phone`}
@@ -403,7 +400,7 @@ export function EnquiryForm({
                       className={inputClass}
                     />
                     {errors.phone && (
-                      <p className="mt-1 flex items-center gap-1 text-xs text-[#B65E43]">
+                      <p className="mt-1 flex items-center gap-1 text-xs text-[#D67438]">
                         <AlertCircle className="h-3.5 w-3.5" />
                         {errors.phone}
                       </p>
@@ -415,7 +412,7 @@ export function EnquiryForm({
                       htmlFor={`${id}-email`}
                       className="type-label block text-[#282923]"
                     >
-                      Email <span className="text-[#B65E43]">*</span>
+                      Email <span className="text-[#D67438]">*</span>
                     </label>
                     <input
                       id={`${id}-email`}
@@ -428,7 +425,7 @@ export function EnquiryForm({
                       className={inputClass}
                     />
                     {errors.email && (
-                      <p className="mt-1 flex items-center gap-1 text-xs text-[#B65E43]">
+                      <p className="mt-1 flex items-center gap-1 text-xs text-[#D67438]">
                         <AlertCircle className="h-3.5 w-3.5" />
                         {errors.email}
                       </p>
@@ -533,7 +530,7 @@ export function EnquiryForm({
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="type-btn inline-flex h-12 w-full items-center justify-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] transition-colors hover:bg-[#B65E43] disabled:opacity-65"
+                    className="type-btn inline-flex h-12 w-full items-center justify-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] transition-colors hover:bg-[#D67438] disabled:opacity-65"
                   >
                     <span>
                       {isSubmitting ? "Preparing..." : "Submit Enquiry"}
