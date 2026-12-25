@@ -97,19 +97,22 @@ export function Navbar() {
 
         <div className="flex items-center gap-2.5 lg:hidden">
           <Link
-            href="/contact"
-            className="type-btn inline-flex h-9 items-center bg-[#293F43] px-3.5 text-[11px] text-[#F8F8F4]"
+            href={pathname === "/" ? "/#enquiry-form" : "/contact"}
+            className="type-btn inline-flex h-9 items-center gap-1.5 whitespace-nowrap border border-[#293F43] bg-[#293F43] px-3.5 text-[11px] text-[#F8F8F4] transition-colors hover:border-[#B65E43] hover:bg-[#B65E43] active:bg-[#B65E43]"
           >
-            Bulk Quote
+            <span>Bulk Quote</span>
+            <span aria-hidden="true" className="text-[#D4A94E]">
+              &rarr;
+            </span>
           </Link>
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="p-1.5 text-[#293F43] focus:outline-none"
+            className="inline-flex h-9 w-9 items-center justify-center border border-[#E9EAE4] text-[#293F43] transition-colors hover:border-[#B65E43] hover:text-[#B65E43] focus:outline-none"
             aria-expanded={mobileOpen}
             aria-label="Toggle navigation menu"
           >
-            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
         </div>
       </div>
@@ -144,10 +147,13 @@ export function Navbar() {
 
               <div className="pt-4">
                 <Link
-                  href="/contact"
-                  className="type-btn flex h-11 w-full items-center justify-center bg-[#293F43] px-5 text-[#F8F8F4]"
+                  href={pathname === "/" ? "/#enquiry-form" : "/contact"}
+                  className="type-btn flex h-11 w-full items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#B65E43]"
                 >
-                  Get a Bulk Quote
+                  <span>Get a Bulk Quote</span>
+                  <span aria-hidden="true" className="text-[#D4A94E]">
+                    &rarr;
+                  </span>
                 </Link>
               </div>
             </div>

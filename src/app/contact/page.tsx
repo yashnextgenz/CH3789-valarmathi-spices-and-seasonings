@@ -22,7 +22,7 @@ export default function ContactPage() {
         imageSrc="/images/bulk-supply-banner.jpg"
         imageAlt="Rich golden turmeric powder and whole raw turmeric roots"
         annotationLabel="04 / DIRECT DESK"
-        annotationText="Namakkal, Tamil Nadu · +91 99944 48869"
+        annotationText="Namakkal, Tamil Nadu · +91 99446 58869"
       />
 
       <Suspense fallback={null}>
