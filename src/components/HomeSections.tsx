@@ -11,7 +11,14 @@ import {
   WHO_WE_SERVE,
 } from "@/data/vssData";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
-import { Reveal, StaggerContainer, StaggerItem } from "./MotionPrimitives";
+import {
+  AnimatedAccentLine,
+  AnimatedEyebrow,
+  MaskText,
+  Reveal,
+  StaggerContainer,
+  StaggerItem,
+} from "./MotionPrimitives";
 import {
   BlockPrintDivider,
   TextileCornerPattern,
@@ -52,28 +59,25 @@ export function HeroSection() {
         <div className="grid w-full items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Editorial Typography & CTAs */}
           <div className="relative z-10 lg:col-span-6">
-            <motion.p
-              initial={{ opacity: 0.9, y: 6 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, ease: "easeOut" }}
-              className="type-label text-[#D4A024]"
-            >
+            <AnimatedEyebrow immediate className="text-[#D4A024]">
               VALARMATHI SPICES &amp; SEASONINGS / INDIA
-            </motion.p>
+            </AnimatedEyebrow>
 
-            <motion.h1
-              initial={{ opacity: 0.95, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
-              className="type-hero mt-4 font-semibold text-[#293F43]"
-            >
-              <span className="block">The Essence of</span>
-              <span className="mt-1 block italic font-normal text-[#D4A024]">
+            <h1 className="type-hero mt-4 font-semibold text-[#293F43]">
+              <MaskText immediate delay={0.05}>
+                The Essence of
+              </MaskText>
+              <MaskText
+                immediate
+                delay={0.16}
+                className="mt-1 italic font-normal text-[#D4A024]"
+              >
                 Indian Turmeric.
-              </span>
-            </motion.h1>
+              </MaskText>
+            </h1>
 
-            <BlockPrintDivider className="mt-6 max-w-[200px]" />
+            <AnimatedAccentLine immediate delay={0.3} className="mt-5 w-24" />
+            <BlockPrintDivider className="mt-3 max-w-[200px]" />
 
             <motion.div
               initial={{ opacity: 0.9, y: 8 }}
@@ -218,12 +222,12 @@ export function IntroducingVssSection() {
             className="pointer-events-none -top-10 right-0 hidden h-44 w-36 opacity-[0.14] lg:absolute lg:block"
           />
 
-          <p className="type-label text-[#D4A024]">01 / ABOUT VSS</p>
+          <AnimatedEyebrow className="text-[#D4A024]">01 / ABOUT VSS</AnimatedEyebrow>
           <h2 className="type-section mt-3 font-semibold text-[#293F43]">
-            Rooted in Indian sourcing.{" "}
-            <span className="italic font-normal">
+            <MaskText>Rooted in Indian sourcing.</MaskText>
+            <MaskText delay={0.08} className="italic font-normal">
               Focused on your business.
-            </span>
+            </MaskText>
           </h2>
           <BlockPrintDivider className="mt-5 max-w-[180px]" />
 
@@ -274,10 +278,12 @@ export function ProductCollectionSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <p className="type-label text-[#D4A024]">02 / PRODUCT COLLECTION</p>
+            <AnimatedEyebrow className="text-[#D4A024]">02 / PRODUCT COLLECTION</AnimatedEyebrow>
             <h2 className="type-section mt-3 font-semibold text-[#293F43]">
-              Pure ingredients.{" "}
-              <span className="italic font-normal">Different possibilities.</span>
+              <MaskText>Pure ingredients.</MaskText>
+              <MaskText delay={0.08} className="italic font-normal">
+                Different possibilities.
+              </MaskText>
             </h2>
             <p className="type-body mt-3 text-[#282923]/75">
               Explore our range of turmeric products for manufacturers,
@@ -376,12 +382,14 @@ export function SpecificationsSection() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="type-label text-[#D4A94E]">
+          <AnimatedEyebrow className="text-[#D4A94E]">
             03 / TURMERIC SPECIFICATIONS
-          </p>
+          </AnimatedEyebrow>
           <h2 className="type-section mt-3 font-semibold text-white">
-            Made to meet your{" "}
-            <span className="italic font-normal">requirements.</span>
+            <MaskText>Made to meet your</MaskText>
+            <MaskText delay={0.08} className="italic font-normal">
+              requirements.
+            </MaskText>
           </h2>
           <p className="type-body mt-4 text-[#F8F8F4]/80">
             Turmeric powder available with different curcumin specifications,
@@ -468,10 +476,12 @@ export function OurProcessSection() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-2xl">
-          <p className="type-label text-[#D4A024]">Our Process</p>
+          <AnimatedEyebrow className="text-[#D4A024]">Our Process</AnimatedEyebrow>
           <h2 className="type-section mt-3 font-semibold text-[#293F43]">
-            From farm sourcing to{" "}
-            <span className="italic font-normal">business supply.</span>
+            <MaskText>From farm sourcing to</MaskText>
+            <MaskText delay={0.08} className="italic font-normal">
+              business supply.
+            </MaskText>
           </h2>
         </Reveal>
 
@@ -510,10 +520,12 @@ export function WhoWeServeSection() {
     <section className="border-t border-[#E9EAE4] bg-[#E9EAE4]/45 py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="type-label text-[#D4A024]">Who We Serve</p>
+          <AnimatedEyebrow className="text-[#D4A024]">Who We Serve</AnimatedEyebrow>
           <h2 className="type-section mt-3 font-semibold text-[#293F43]">
-            Supporting the businesses behind{" "}
-            <span className="italic font-normal">India&apos;s spice industry.</span>
+            <MaskText>Supporting the businesses behind</MaskText>
+            <MaskText delay={0.08} className="italic font-normal">
+              India&apos;s spice industry.
+            </MaskText>
           </h2>
         </Reveal>
 

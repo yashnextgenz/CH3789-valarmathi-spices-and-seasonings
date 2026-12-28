@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { AnimatedEyebrow, MaskText } from "./MotionPrimitives";
 import {
   TextileCornerPattern,
   TurmericBotanicalIllustration,
@@ -16,9 +17,11 @@ export function BulkCtaBanner() {
       />
 
       <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-        <p className="type-label text-[#D4A94E]">Bulk B2B Supply</p>
+        <AnimatedEyebrow className="text-[#D4A94E]">Bulk B2B Supply</AnimatedEyebrow>
         <h2 className="type-section mt-4 font-semibold text-white">
-          Have a turmeric <span className="italic font-normal">requirement?</span>
+          <MaskText>
+            Have a turmeric <span className="italic font-normal">requirement?</span>
+          </MaskText>
         </h2>
         <p className="type-body mx-auto mt-4 max-w-xl text-[#F8F8F4]/80">
           Let&apos;s discuss your product, preferred specifications and bulk

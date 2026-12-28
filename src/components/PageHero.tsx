@@ -2,6 +2,11 @@ import React from "react";
 import Link from "next/link";
 import { WaterWaveImage } from "./ui/WaterWaveImage";
 import {
+  AnimatedAccentLine,
+  AnimatedEyebrow,
+  MaskText,
+} from "./MotionPrimitives";
+import {
   BlockPrintDivider,
   TextileCornerPattern,
   TurmericBotanicalIllustration,
@@ -40,15 +45,24 @@ export function PageHero({
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column */}
           <div className="relative z-10 lg:col-span-7">
-            <p className="type-label text-[#D4A024]">{eyebrow}</p>
+            <AnimatedEyebrow immediate className="text-[#D4A024]">
+              {eyebrow}
+            </AnimatedEyebrow>
             <h1 className="type-section mt-3 font-semibold text-[#293F43]">
-              {titlePrefix}{" "}
-              <span className="italic font-normal text-[#D4A024]">
+              <MaskText immediate delay={0.05}>
+                {titlePrefix}
+              </MaskText>
+              <MaskText
+                immediate
+                delay={0.14}
+                className="italic font-normal text-[#D4A024]"
+              >
                 {titleItalic}
-              </span>
+              </MaskText>
             </h1>
 
-            <BlockPrintDivider className="mt-5 max-w-[200px]" />
+            <AnimatedAccentLine immediate delay={0.25} className="mt-5 w-20" />
+            <BlockPrintDivider className="mt-3 max-w-[200px]" />
 
             <p className="type-body mt-5 max-w-2xl text-[#282923]/75">
               {description}
