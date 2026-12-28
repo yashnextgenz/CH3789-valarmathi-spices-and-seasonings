@@ -98,16 +98,27 @@ export function Footer() {
           <div className="space-y-2.5 md:space-y-4">
             <h3 className="type-label text-[#D4A94E]">Contact</h3>
             <div className="space-y-2 text-xs text-[#F8F8F4]/80 md:space-y-3 md:text-sm">
-              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 md:block">
+              <div className="space-y-1">
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 md:block">
+                  <a
+                    href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
+                    className="font-medium text-white hover:text-[#D4A94E]"
+                  >
+                    {COMPANY_INFO.primaryPhone}
+                  </a>
+                  <a
+                    href={`tel:${COMPANY_INFO.secondaryPhone.replace(/\s+/g, "")}`}
+                    className="block text-[11px] text-[#F8F8F4]/70 hover:text-[#D4A94E] md:mt-0.5 md:text-xs"
+                  >
+                    {COMPANY_INFO.secondaryPhone}
+                  </a>
+                </div>
                 <a
-                  href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                  className="font-medium text-white hover:text-[#D4A94E]"
+                  href={`tel:${COMPANY_INFO.landline.replace(/[^0-9]/g, "")}`}
+                  className="block text-[11px] text-[#F8F8F4]/65 hover:text-[#D4A94E] md:text-xs"
                 >
-                  {COMPANY_INFO.primaryPhone}
+                  Landline: {COMPANY_INFO.landline}
                 </a>
-                <p className="text-[11px] text-[#F8F8F4]/60 md:mt-0.5 md:text-xs">
-                  {COMPANY_INFO.additionalPhones.join(" · ")}
-                </p>
               </div>
 
               <a

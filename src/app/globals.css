@@ -3,7 +3,7 @@
 @theme {
   --color-natural: #F8F8F4;
   --color-indigo: #293F43;
-  --color-terracotta: #D67438;
+  --color-terracotta: #D4A024;
   --color-saffron: #D4A94E;
   --color-leaf: #596B54;
   --color-charcoal: #282923;
@@ -39,15 +39,15 @@
 /* Reusable Editorial Typography System */
 .type-hero {
   font-family: var(--font-serif);
-  font-size: clamp(3.5rem, 7vw, 6.5rem);
-  line-height: 0.98;
+  font-size: clamp(2.75rem, 7vw, 6.25rem);
+  line-height: 1.02;
   letter-spacing: -0.025em;
 }
 
 .type-section {
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 4.5vw, 4.5rem);
-  line-height: 1.06;
+  font-size: clamp(2.1rem, 4.5vw, 4.25rem);
+  line-height: 1.08;
   letter-spacing: -0.02em;
 }
 
@@ -113,5 +113,5 @@
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #D67438;
+  background: #D4A024;
 }

@@ -24,6 +24,8 @@ export const COMPANY_INFO = {
   tagline: "Connecting Indian sourcing with business requirements.",
   primaryPhone: "+91 99944 48869",
   primaryPhoneRaw: "+919994448869",
+  secondaryPhone: "+91 99446 58869",
+  landline: "04287-299959",
   additionalPhones: ["+91 99446 58869", "04287-299959"],
   email: "valarmathispices@gmail.com",
   website: "www.valarmathispices.com",

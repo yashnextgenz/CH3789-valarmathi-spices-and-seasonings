@@ -16,7 +16,7 @@ export function VssMonogram({
 }) {
   const isLight = variant === "light";
   const primaryColor = isLight ? "#F8F8F4" : "#293F43";
-  const accentColor = isLight ? "#D67438" : "#D67438";
+  const accentColor = isLight ? "#D4A024" : "#D4A024";
 
   return (
     <svg
@@ -87,9 +87,9 @@ export function VssLogo({
           VALARMATHI
         </span>
         <span
-          className={`mt-1 font-[var(--font-manrope)] text-[9px] font-medium uppercase tracking-[0.18em] sm:text-[9.5px] ${
-            compactOnMobile ? "hidden sm:block" : "block"
-          } ${isLight ? "text-[#D67438]" : "text-[#D67438]"}`}
+          className={`mt-1 font-[var(--font-manrope)] text-[8px] font-semibold uppercase tracking-[0.16em] sm:text-[9.5px] sm:tracking-[0.18em] ${
+            isLight ? "text-[#D4A024]" : "text-[#9E7210]"
+          }`}
         >
           SPICES AND SEASONINGS
         </span>
