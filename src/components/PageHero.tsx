@@ -45,17 +45,17 @@ export function PageHero({
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column */}
           <div className="relative z-10 lg:col-span-7">
-            <AnimatedEyebrow immediate className="text-[#D4A024]">
+            <AnimatedEyebrow immediate className="text-[#D9773D]">
               {eyebrow}
             </AnimatedEyebrow>
-            <h1 className="type-section mt-3 font-semibold text-[#293F43]">
+            <h1 className="type-section mt-3 font-semibold text-[#1B3A66]">
               <MaskText immediate delay={0.05}>
                 {titlePrefix}
               </MaskText>
               <MaskText
                 immediate
                 delay={0.14}
-                className="italic font-normal text-[#D4A024]"
+                className="italic font-normal text-[#D9773D]"
               >
                 {titleItalic}
               </MaskText>
@@ -73,7 +73,7 @@ export function PageHero({
                 <Link
                   href={ctaHref}
                   data-cursor="button"
-                  className="type-btn group inline-flex h-11 items-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] transition-colors hover:bg-[#D4A024]"
+                  className="type-btn group inline-flex h-11 items-center gap-2 bg-[#1B3A66] px-6 text-[#F8F8F4] transition-colors hover:bg-[#D9773D]"
                 >
                   <span>{ctaLabel}</span>
                   <span
@@ -91,11 +91,11 @@ export function PageHero({
           <div className="relative lg:col-span-5">
             <div
               aria-hidden="true"
-              className="absolute -bottom-4 -right-3 left-6 top-6 bg-[#293F43]"
+              className="absolute -bottom-4 -right-3 left-6 top-6 bg-[#1B3A66]"
             />
 
             <TurmericBotanicalIllustration
-              strokeColor="#596B54"
+              strokeColor="#1B3A66"
               className="pointer-events-none -left-10 -top-10 hidden h-36 w-28 opacity-[0.14] sm:absolute sm:block"
             />
 
@@ -109,8 +109,8 @@ export function PageHero({
                 containerClassName="aspect-[4/3] w-full"
                 imageClassName="object-cover"
               />
-              <div className="flex items-center justify-between gap-3 border-t border-white/15 bg-[#293F43]/95 px-4 py-2.5 text-[#F8F8F4]">
-                <span className="type-label text-[10px] text-[#D4A94E]">
+              <div className="flex items-center justify-between gap-3 border-t border-white/15 bg-[#1B3A66]/95 px-4 py-2.5 text-[#F8F8F4]">
+                <span className="type-label text-[10px] text-[#E8935C]">
                   {annotationLabel}
                 </span>
                 <span className="font-[var(--font-dm-sans)] text-xs text-[#F8F8F4]/80">

@@ -183,7 +183,7 @@ export function AnimatedAccentLine({
         animate={{ scaleX: 1 }}
         transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
         style={{ transformOrigin: "left" }}
-        className={`block h-[2px] bg-[#D4A024] ${className}`}
+        className={`block h-[2px] bg-[#D9773D] ${className}`}
       />
     );
   }
@@ -196,7 +196,7 @@ export function AnimatedAccentLine({
       viewport={{ once: true, amount: "some" }}
       transition={{ duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] }}
       style={{ transformOrigin: "left" }}
-      className={`block h-[2px] bg-[#D4A024] ${className}`}
+      className={`block h-[2px] bg-[#D9773D] ${className}`}
     />
   );
 }

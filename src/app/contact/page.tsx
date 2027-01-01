@@ -32,7 +32,7 @@ export default function ContactPage() {
       <section className="border-t border-[#E9EAE4] bg-[#E9EAE4]/45 py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-6">
-            <h2 className="font-serif text-2xl font-bold text-[#293F43]">
+            <h2 className="font-serif text-2xl font-bold text-[#1B3A66]">
               Location &ndash; Namakkal, Tamil Nadu
             </h2>
             <p className="mt-1 text-sm text-[#282923]/75">

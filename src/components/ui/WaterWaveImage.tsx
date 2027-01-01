@@ -79,7 +79,7 @@ export function WaterWaveImage({
     waveLayerRef.current.style.webkitMaskImage = mask;
 
     if (sheenRef.current) {
-      sheenRef.current.style.background = `radial-gradient(circle 115px at ${x}px ${y}px, rgba(248,248,244,0.22), rgba(212,169,78,0.08) 45%, transparent 72%)`;
+      sheenRef.current.style.background = `radial-gradient(circle 115px at ${x}px ${y}px, rgba(248,248,244,0.22), rgba(232, 147, 92,0.08) 45%, transparent 72%)`;
     }
   };
 

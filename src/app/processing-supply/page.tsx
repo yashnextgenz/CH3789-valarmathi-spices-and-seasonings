@@ -52,8 +52,8 @@ export default function ProcessingSupplyPage() {
               </div>
 
               <div className="md:col-span-7">
-                <span className="type-label text-[#D4A024]">{item.step}</span>
-                <h2 className="mt-2 font-serif text-2xl font-bold text-[#293F43] sm:text-3xl">
+                <span className="type-label text-[#D9773D]">{item.step}</span>
+                <h2 className="mt-2 font-serif text-2xl font-bold text-[#1B3A66] sm:text-3xl">
                   {item.title}
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-[#282923]/75">
@@ -69,7 +69,7 @@ export default function ProcessingSupplyPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 md:grid-cols-2">
             <div className="border border-[#E9EAE4] bg-white p-8 lg:p-10">
-              <h3 className="font-serif text-2xl font-bold text-[#293F43]">
+              <h3 className="font-serif text-2xl font-bold text-[#1B3A66]">
                 IPM &amp; Conventional Categories
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#282923]/75">
@@ -82,7 +82,7 @@ export default function ProcessingSupplyPage() {
             </div>
 
             <div className="border border-[#E9EAE4] bg-white p-8 lg:p-10">
-              <h3 className="font-serif text-2xl font-bold text-[#293F43]">
+              <h3 className="font-serif text-2xl font-bold text-[#1B3A66]">
                 Domestic B2B Supply
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#282923]/75">
@@ -94,7 +94,7 @@ export default function ProcessingSupplyPage() {
               </p>
               <Link
                 href="/contact"
-                className="type-btn mt-6 inline-flex items-center gap-2 border-b border-[#293F43] pb-1 text-[#293F43] hover:border-[#D4A024] hover:text-[#D4A024]"
+                className="type-btn mt-6 inline-flex items-center gap-2 border-b border-[#1B3A66] pb-1 text-[#1B3A66] hover:border-[#D9773D] hover:text-[#D9773D]"
               >
                 <span>Request Supply Details</span>
                 <span>&rarr;</span>

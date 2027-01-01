@@ -15,10 +15,10 @@ export default function ProductsPage() {
   return (
     <div>
       <PageHero
-        eyebrow="PRODUCT CATALOGUE / 06 CATEGORIES"
+        eyebrow="PRODUCT CATALOGUE / 08 PRODUCTS"
         titlePrefix="Turmeric Products &"
         titleItalic="Specifications."
-        description="Six core turmeric categories for manufacturers, wholesalers, processors, and India-based exporters. Curcumin Powder is supplied as a separate product category."
+        description="Eight turmeric products for manufacturers, wholesalers, processors, and India-based exporters. Curcumin Powder is supplied as a separate product category."
         imageSrc="/images/product-ipm-turmeric.jpg"
         imageAlt="Golden IPM turmeric powder in brass katori bowl with polished turmeric fingers"
         annotationLabel="02 / PRODUCT RANGE"

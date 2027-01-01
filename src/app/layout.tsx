@@ -86,7 +86,7 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${cormorant.variable} ${dmSans.variable} ${manrope.variable}`}
     >
-      <body className="min-h-screen bg-[#F8F8F4] font-sans text-[#282923] antialiased selection:bg-[#D4A94E]/25 selection:text-[#293F43]">
+      <body className="min-h-screen bg-[#F8F8F4] font-sans text-[#282923] antialiased selection:bg-[#E8935C]/25 selection:text-[#1B3A66]">
         <CustomCursor />
         <Navbar />
         <main>{children}</main>

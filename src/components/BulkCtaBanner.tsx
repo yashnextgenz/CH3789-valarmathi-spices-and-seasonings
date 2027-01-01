@@ -9,15 +9,15 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export function BulkCtaBanner() {
   return (
-    <section className="relative overflow-hidden bg-[#293F43] py-20 text-[#F8F8F4] lg:py-28">
+    <section className="relative overflow-hidden bg-[#1B3A66] py-20 text-[#F8F8F4] lg:py-28">
       <TextileCornerPattern className="absolute left-0 top-0 h-56 w-56" />
       <TurmericBotanicalIllustration
-        strokeColor="#D4A94E"
+        strokeColor="#E8935C"
         className="pointer-events-none absolute -bottom-10 right-6 h-72 w-56 opacity-[0.1] lg:right-16"
       />
 
       <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-        <AnimatedEyebrow className="text-[#D4A94E]">Bulk B2B Supply</AnimatedEyebrow>
+        <AnimatedEyebrow className="text-[#E8935C]">Bulk B2B Supply</AnimatedEyebrow>
         <h2 className="type-section mt-4 font-semibold text-white">
           <MaskText>
             Have a turmeric <span className="italic font-normal">requirement?</span>
@@ -32,7 +32,7 @@ export function BulkCtaBanner() {
           <Link
             href="/#enquiry-form"
             data-cursor="button"
-            className="type-btn group inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D4A024] px-7 text-[#282923] transition-colors hover:bg-[#D4A94E] sm:w-auto"
+            className="type-btn group inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D9773D] px-7 text-[#F8F8F4] transition-colors hover:bg-[#F8F8F4] hover:text-[#1B3A66] sm:w-auto"
           >
             <span>Request a Bulk Quote</span>
             <span
@@ -47,7 +47,7 @@ export function BulkCtaBanner() {
             href={buildWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="type-btn inline-flex h-12 w-full items-center justify-center gap-2 border border-[#F8F8F4]/30 px-7 text-[#F8F8F4] transition-colors hover:border-[#D4A94E] hover:text-[#D4A94E] sm:w-auto"
+            className="type-btn inline-flex h-12 w-full items-center justify-center gap-2 border border-[#F8F8F4]/30 px-7 text-[#F8F8F4] transition-colors hover:border-[#E8935C] hover:text-[#E8935C] sm:w-auto"
           >
             <span>Connect on WhatsApp</span>
             <span aria-hidden="true">&#8599;</span>

@@ -110,16 +110,16 @@ export function CustomCursor() {
           variant === "image"
             ? "rgba(248, 248, 244, 0.25)"
             : variant === "button"
-            ? "rgba(212, 169, 78, 0.95)"
+            ? "rgba(232, 147, 92, 0.95)"
             : variant === "link"
-            ? "rgba(41, 63, 67, 0.16)"
-            : "rgba(41, 63, 67, 0.1)",
+            ? "rgba(27, 58, 102, 0.16)"
+            : "rgba(27, 58, 102, 0.1)",
         borderColor:
           variant === "image"
             ? "#F8F8F4"
             : variant === "button"
-            ? "#D4A94E"
-            : "#293F43",
+            ? "#E8935C"
+            : "#1B3A66",
       }}
       transition={{
         type: "spring",
@@ -130,7 +130,7 @@ export function CustomCursor() {
       className="pointer-events-none fixed left-0 top-0 z-[9999] flex items-center justify-center rounded-full border-[1.5px] select-none"
     >
       {(variant === "default" || variant === "image") && (
-        <span className="h-1 w-1 rounded-full bg-[#D4A94E]" />
+        <span className="h-1 w-1 rounded-full bg-[#E8935C]" />
       )}
 
       {variant === "button" && (

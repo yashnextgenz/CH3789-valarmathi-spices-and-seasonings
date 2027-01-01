@@ -2,10 +2,10 @@
 
 @theme {
   --color-natural: #F8F8F4;
-  --color-indigo: #293F43;
-  --color-terracotta: #D4A024;
-  --color-saffron: #D4A94E;
-  --color-leaf: #596B54;
+  --color-indigo: #1B3A66;
+  --color-terracotta: #D9773D;
+  --color-saffron: #E8935C;
+  --color-leaf: #1B3A66;
   --color-charcoal: #282923;
   --color-softgrey: #E9EAE4;
 
@@ -109,9 +109,9 @@
   background: #F8F8F4;
 }
 ::-webkit-scrollbar-thumb {
-  background: #293F43;
+  background: #1B3A66;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #D4A024;
+  background: #D9773D;
 }

@@ -10,10 +10,10 @@ import {
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#293F43] text-[#F8F8F4]">
+    <footer className="relative overflow-hidden bg-[#1B3A66] text-[#F8F8F4]">
       <TextileCornerPattern className="absolute right-0 top-0 h-36 w-36 md:h-48 md:w-48" />
       <TurmericBotanicalIllustration
-        strokeColor="#D4A94E"
+        strokeColor="#E8935C"
         className="pointer-events-none absolute -bottom-8 -right-4 hidden h-64 w-52 opacity-[0.08] md:block"
       />
 
@@ -22,7 +22,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-2.5 md:space-y-5">
             <VssLogo variant="light" />
-            <p className="font-serif text-sm italic text-[#D4A94E] md:text-lg">
+            <p className="font-serif text-sm italic text-[#E8935C] md:text-lg">
               &ldquo;{COMPANY_INFO.tagline}&rdquo;
             </p>
             <p className="hidden text-sm leading-relaxed text-[#F8F8F4]/75 md:block">
@@ -35,17 +35,17 @@ export function Footer() {
           {/* Navigation & Products side-by-side on mobile */}
           <div className="grid grid-cols-2 gap-6 md:contents">
             <div>
-              <h3 className="type-label text-[#D4A94E]">Navigation</h3>
+              <h3 className="type-label text-[#E8935C]">Navigation</h3>
               <ul className="mt-3 space-y-1.5 text-xs text-[#F8F8F4]/80 md:mt-5 md:space-y-2.5 md:text-sm">
                 <li>
-                  <Link href="/" className="transition-colors hover:text-[#D4A94E]">
+                  <Link href="/" className="transition-colors hover:text-[#E8935C]">
                     Home
                   </Link>
                 </li>
                 <li>
                   <Link
                     href="/about"
-                    className="transition-colors hover:text-[#D4A94E]"
+                    className="transition-colors hover:text-[#E8935C]"
                   >
                     About
                   </Link>
@@ -53,7 +53,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="/products"
-                    className="transition-colors hover:text-[#D4A94E]"
+                    className="transition-colors hover:text-[#E8935C]"
                   >
                     Products
                   </Link>
@@ -61,7 +61,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="/processing-supply"
-                    className="transition-colors hover:text-[#D4A94E]"
+                    className="transition-colors hover:text-[#E8935C]"
                   >
                     Processing
                   </Link>
@@ -69,7 +69,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="/contact"
-                    className="transition-colors hover:text-[#D4A94E]"
+                    className="transition-colors hover:text-[#E8935C]"
                   >
                     Contact
                   </Link>
@@ -78,13 +78,13 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="type-label text-[#D4A94E]">Products</h3>
+              <h3 className="type-label text-[#E8935C]">Products</h3>
               <ul className="mt-3 space-y-1.5 text-xs text-[#F8F8F4]/80 md:mt-5 md:space-y-2.5 md:text-sm">
                 {PRODUCTS.map((product) => (
                   <li key={product.id}>
                     <Link
                       href={`/products?product=${encodeURIComponent(product.name)}`}
-                      className="transition-colors hover:text-[#D4A94E]"
+                      className="transition-colors hover:text-[#E8935C]"
                     >
                       {product.name}
                     </Link>
@@ -96,26 +96,26 @@ export function Footer() {
 
           {/* Contact */}
           <div className="space-y-2.5 md:space-y-4">
-            <h3 className="type-label text-[#D4A94E]">Contact</h3>
+            <h3 className="type-label text-[#E8935C]">Contact</h3>
             <div className="space-y-2 text-xs text-[#F8F8F4]/80 md:space-y-3 md:text-sm">
               <div className="space-y-1">
                 <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 md:block">
                   <a
                     href={`tel:${COMPANY_INFO.primaryPhoneRaw}`}
-                    className="font-medium text-white hover:text-[#D4A94E]"
+                    className="font-medium text-white hover:text-[#E8935C]"
                   >
                     {COMPANY_INFO.primaryPhone}
                   </a>
                   <a
                     href={`tel:${COMPANY_INFO.secondaryPhone.replace(/\s+/g, "")}`}
-                    className="block text-[11px] text-[#F8F8F4]/70 hover:text-[#D4A94E] md:mt-0.5 md:text-xs"
+                    className="block text-[11px] text-[#F8F8F4]/70 hover:text-[#E8935C] md:mt-0.5 md:text-xs"
                   >
                     {COMPANY_INFO.secondaryPhone}
                   </a>
                 </div>
                 <a
                   href={`tel:${COMPANY_INFO.landline.replace(/[^0-9]/g, "")}`}
-                  className="block text-[11px] text-[#F8F8F4]/65 hover:text-[#D4A94E] md:text-xs"
+                  className="block text-[11px] text-[#F8F8F4]/65 hover:text-[#E8935C] md:text-xs"
                 >
                   Landline: {COMPANY_INFO.landline}
                 </a>
@@ -123,7 +123,7 @@ export function Footer() {
 
               <a
                 href={`mailto:${COMPANY_INFO.email}`}
-                className="block hover:text-[#D4A94E]"
+                className="block hover:text-[#E8935C]"
               >
                 {COMPANY_INFO.email}
               </a>
@@ -144,7 +144,7 @@ export function Footer() {
                   href={buildWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="type-btn inline-flex h-9 items-center gap-2 border border-[#D4A94E]/60 px-3.5 text-[#D4A94E] transition-colors hover:bg-[#D4A94E] hover:text-[#293F43] md:h-10 md:px-4"
+                  className="type-btn inline-flex h-9 items-center gap-2 border border-[#E8935C]/60 px-3.5 text-[#E8935C] transition-colors hover:bg-[#E8935C] hover:text-[#1B3A66] md:h-10 md:px-4"
                 >
                   <span>WhatsApp</span>
                   <span>&#8599;</span>

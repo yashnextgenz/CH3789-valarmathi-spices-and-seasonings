@@ -59,18 +59,18 @@ export function HeroSection() {
         <div className="grid w-full items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Editorial Typography & CTAs */}
           <div className="relative z-10 lg:col-span-6">
-            <AnimatedEyebrow immediate className="text-[#D4A024]">
+            <AnimatedEyebrow immediate className="text-[#D9773D]">
               VALARMATHI SPICES &amp; SEASONINGS / INDIA
             </AnimatedEyebrow>
 
-            <h1 className="type-hero mt-4 font-semibold text-[#293F43]">
+            <h1 className="type-hero mt-4 font-semibold text-[#1B3A66]">
               <MaskText immediate delay={0.05}>
                 The Essence of
               </MaskText>
               <MaskText
                 immediate
                 delay={0.16}
-                className="mt-1 italic font-normal text-[#D4A024]"
+                className="mt-1 italic font-normal text-[#D9773D]"
               >
                 Indian Turmeric.
               </MaskText>
@@ -85,7 +85,7 @@ export function HeroSection() {
               transition={{ duration: 0.45, delay: 0.1, ease: "easeOut" }}
               className="mt-5 space-y-3"
             >
-              <p className="font-serif text-xl font-medium leading-snug text-[#293F43] sm:text-2xl">
+              <p className="font-serif text-xl font-medium leading-snug text-[#1B3A66] sm:text-2xl">
                 Rooted in farmer sourcing. Prepared for modern ingredient
                 requirements.
               </p>
@@ -104,7 +104,7 @@ export function HeroSection() {
               <a
                 href="#products"
                 data-cursor="button"
-                className="type-btn group inline-flex h-12 items-center justify-center gap-2.5 bg-[#293F43] px-7 text-[#F8F8F4] transition-colors hover:bg-[#D4A024]"
+                className="type-btn group inline-flex h-12 items-center justify-center gap-2.5 bg-[#1B3A66] px-7 text-[#F8F8F4] transition-colors hover:bg-[#D9773D]"
               >
                 <span>Explore Our Products</span>
                 <span
@@ -118,12 +118,12 @@ export function HeroSection() {
               <a
                 href="#enquiry-form"
                 data-cursor="button"
-                className="type-btn group inline-flex h-12 items-center justify-center gap-2 border border-[#D4A024]/55 px-7 text-[#293F43] transition-colors hover:border-[#D4A024] hover:bg-[#D4A024]/5 hover:text-[#D4A024]"
+                className="type-btn group inline-flex h-12 items-center justify-center gap-2 border border-[#D9773D]/55 px-7 text-[#1B3A66] transition-colors hover:border-[#D9773D] hover:bg-[#D9773D]/5 hover:text-[#D9773D]"
               >
                 <span>Discuss Your Requirements</span>
                 <span
                   aria-hidden="true"
-                  className="text-[#D4A024] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                  className="text-[#D9773D] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                 >
                   &#8599;
                 </span>
@@ -136,7 +136,7 @@ export function HeroSection() {
             {/* Deep Indian Indigo visual panel behind right/bottom edge */}
             <div
               aria-hidden="true"
-              className="absolute -bottom-5 -right-3 top-8 left-8 bg-[#293F43] sm:-bottom-6 sm:-right-5 sm:left-10"
+              className="absolute -bottom-5 -right-3 top-8 left-8 bg-[#1B3A66] sm:-bottom-6 sm:-right-5 sm:left-10"
             />
 
             {/* Small botanical illustration near image */}
@@ -147,7 +147,7 @@ export function HeroSection() {
               className="pointer-events-none absolute -left-10 -top-10 z-0 hidden sm:block"
             >
               <TurmericBotanicalIllustration
-                strokeColor="#596B54"
+                strokeColor="#1B3A66"
                 className="h-44 w-36"
               />
             </motion.div>
@@ -155,7 +155,7 @@ export function HeroSection() {
             {/* Vertical editorial metadata */}
             <div
               aria-hidden="true"
-              className="type-label absolute -right-7 top-10 z-20 hidden text-[10px] text-[#293F43]/70 xl:block"
+              className="type-label absolute -right-7 top-10 z-20 hidden text-[10px] text-[#1B3A66]/70 xl:block"
               style={{ writingMode: "vertical-rl" }}
             >
               NAMAKKAL, TAMIL NADU &mdash; INDIA
@@ -185,8 +185,8 @@ export function HeroSection() {
               </motion.div>
 
               {/* Subtle product-related annotation */}
-              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/15 bg-[#293F43]/95 px-5 py-3 text-[#F8F8F4]">
-                <span className="type-label text-[10px] text-[#D4A94E]">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/15 bg-[#1B3A66]/95 px-5 py-3 text-[#F8F8F4]">
+                <span className="type-label text-[10px] text-[#E8935C]">
                   01 / B2B Ingredient Supply
                 </span>
                 <span className="font-[var(--font-dm-sans)] text-xs text-[#F8F8F4]/85">
@@ -202,9 +202,9 @@ export function HeroSection() {
       <div className="relative z-10 border-y border-[#E9EAE4] bg-[#F8F8F4]">
         <div className="type-label mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-8 gap-y-2 px-4 py-3.5 text-[#282923]/75 sm:justify-between sm:px-6 lg:px-8">
           <span>Farmer Sourcing</span>
-          <span className="hidden text-[#D4A024] sm:inline">/</span>
+          <span className="hidden text-[#D9773D] sm:inline">/</span>
           <span>Buyer-Specific Processing</span>
-          <span className="hidden text-[#D4A024] sm:inline">/</span>
+          <span className="hidden text-[#D9773D] sm:inline">/</span>
           <span>Domestic B2B Supply</span>
         </div>
       </div>
@@ -218,12 +218,12 @@ export function IntroducingVssSection() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
         <Reveal className="relative lg:col-span-5">
           <TurmericBotanicalIllustration
-            strokeColor="#596B54"
+            strokeColor="#1B3A66"
             className="pointer-events-none -top-10 right-0 hidden h-44 w-36 opacity-[0.14] lg:absolute lg:block"
           />
 
-          <AnimatedEyebrow className="text-[#D4A024]">01 / ABOUT VSS</AnimatedEyebrow>
-          <h2 className="type-section mt-3 font-semibold text-[#293F43]">
+          <AnimatedEyebrow className="text-[#D9773D]">01 / ABOUT VSS</AnimatedEyebrow>
+          <h2 className="type-section mt-3 font-semibold text-[#1B3A66]">
             <MaskText>Rooted in Indian sourcing.</MaskText>
             <MaskText delay={0.08} className="italic font-normal">
               Focused on your business.
@@ -241,7 +241,7 @@ export function IntroducingVssSection() {
             <Link
               href="/about"
               data-cursor="button"
-              className="type-btn group inline-flex items-center gap-2 border-b border-[#293F43] pb-1 text-[#293F43] transition-colors hover:border-[#D4A024] hover:text-[#D4A024]"
+              className="type-btn group inline-flex items-center gap-2 border-b border-[#1B3A66] pb-1 text-[#1B3A66] transition-colors hover:border-[#D9773D] hover:text-[#D9773D]"
             >
               <span>Discover VSS</span>
               <span
@@ -278,8 +278,8 @@ export function ProductCollectionSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <AnimatedEyebrow className="text-[#D4A024]">02 / PRODUCT COLLECTION</AnimatedEyebrow>
-            <h2 className="type-section mt-3 font-semibold text-[#293F43]">
+            <AnimatedEyebrow className="text-[#D9773D]">02 / PRODUCT COLLECTION</AnimatedEyebrow>
+            <h2 className="type-section mt-3 font-semibold text-[#1B3A66]">
               <MaskText>Pure ingredients.</MaskText>
               <MaskText delay={0.08} className="italic font-normal">
                 Different possibilities.
@@ -294,7 +294,7 @@ export function ProductCollectionSection() {
           <Link
             href="/products"
             data-cursor="button"
-            className="type-btn group inline-flex items-center gap-2 self-start border-b border-[#293F43] pb-1 text-[#293F43] hover:border-[#D4A024] hover:text-[#D4A024] md:self-auto"
+            className="type-btn group inline-flex items-center gap-2 self-start border-b border-[#1B3A66] pb-1 text-[#1B3A66] hover:border-[#D9773D] hover:text-[#D9773D] md:self-auto"
           >
             <span>View All Products</span>
             <span
@@ -321,14 +321,14 @@ export function ProductCollectionSection() {
 
                 <div className="mt-5 flex flex-1 flex-col">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="type-label text-[#D4A024]">
+                    <span className="type-label text-[#D9773D]">
                       {product.code}
                     </span>
                     <span className="type-label text-[10px] text-[#282923]/55">
                       {product.category}
                     </span>
                   </div>
-                  <h3 className="mt-2 font-serif text-[1.7rem] font-semibold leading-snug text-[#293F43]">
+                  <h3 className="mt-2 font-serif text-[1.7rem] font-semibold leading-snug text-[#1B3A66]">
                     {product.name}
                   </h3>
                   <p className="mt-2.5 flex-1 text-[15px] leading-relaxed text-[#282923]/75">
@@ -340,7 +340,7 @@ export function ProductCollectionSection() {
                       type="button"
                       data-cursor="button"
                       onClick={() => triggerEnquirySelection(product.name)}
-                      className="type-btn group/btn inline-flex items-center gap-2 text-[#293F43] transition-colors hover:text-[#D4A024]"
+                      className="type-btn group/btn inline-flex items-center gap-2 text-[#1B3A66] transition-colors hover:text-[#D9773D]"
                     >
                       <span>Enquire</span>
                       <span
@@ -355,7 +355,7 @@ export function ProductCollectionSection() {
                       href={buildWhatsAppUrl({ product: product.name })}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="type-btn text-[11px] text-[#596B54] hover:text-[#D4A024]"
+                      className="type-btn text-[11px] text-[#1B3A66] hover:text-[#D9773D]"
                     >
                       WhatsApp &#8599;
                     </a>
@@ -376,13 +376,13 @@ export function SpecificationsSection() {
   return (
     <section
       id="specifications"
-      className="relative scroll-mt-20 overflow-hidden bg-[#293F43] py-20 text-[#F8F8F4] lg:py-28"
+      className="relative scroll-mt-20 overflow-hidden bg-[#1B3A66] py-20 text-[#F8F8F4] lg:py-28"
     >
       <TextileCornerPattern className="absolute right-0 top-0 h-56 w-56" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <AnimatedEyebrow className="text-[#D4A94E]">
+          <AnimatedEyebrow className="text-[#E8935C]">
             03 / TURMERIC SPECIFICATIONS
           </AnimatedEyebrow>
           <h2 className="type-section mt-3 font-semibold text-white">
@@ -407,19 +407,19 @@ export function SpecificationsSection() {
                   onClick={() => setSelectedSpec(spec.percentage)}
                   className={`flex h-full w-full flex-col justify-between border-l pl-5 text-left transition-colors ${
                     isSelected
-                      ? "border-[#D4A94E]"
-                      : "border-white/15 hover:border-[#D4A94E]/60"
+                      ? "border-[#E8935C]"
+                      : "border-white/15 hover:border-[#E8935C]/60"
                   }`}
                 >
                   <div>
                     <p
                       className={`font-[var(--font-manrope)] text-5xl font-semibold tracking-tight ${
-                        isSelected ? "text-[#D4A94E]" : "text-white"
+                        isSelected ? "text-[#E8935C]" : "text-white"
                       }`}
                     >
                       {spec.percentage}
                     </p>
-                    <p className="type-label mt-2 text-[10.5px] text-[#D4A94E]">
+                    <p className="type-label mt-2 text-[10.5px] text-[#E8935C]">
                       Curcumin Spec
                     </p>
                   </div>
@@ -438,7 +438,7 @@ export function SpecificationsSection() {
         >
           <p className="max-w-xl text-xs leading-relaxed text-[#F8F8F4]/75">
             Clarification: These percentages represent{" "}
-            <span className="font-medium text-[#D4A94E]">
+            <span className="font-medium text-[#E8935C]">
               turmeric powder curcumin specifications
             </span>
             . Curcumin powder is a separate product.
@@ -450,7 +450,7 @@ export function SpecificationsSection() {
             onClick={() =>
               triggerEnquirySelection("IPM Turmeric Powder", selectedSpec)
             }
-            className="type-btn group inline-flex h-12 items-center gap-2 self-start bg-[#D4A94E] px-6 text-[#282923] transition-colors hover:bg-[#F8F8F4] sm:self-auto"
+            className="type-btn group inline-flex h-12 items-center gap-2 self-start bg-[#E8935C] px-6 text-[#282923] transition-colors hover:bg-[#F8F8F4] sm:self-auto"
           >
             <span>Discuss Specifications ({selectedSpec})</span>
             <span
@@ -470,14 +470,14 @@ export function OurProcessSection() {
   return (
     <section className="relative bg-[#F8F8F4] py-20 lg:py-28">
       <TurmericBotanicalIllustration
-        strokeColor="#596B54"
+        strokeColor="#1B3A66"
         className="pointer-events-none absolute right-8 top-14 hidden h-48 w-36 opacity-[0.09] lg:block"
       />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-2xl">
-          <AnimatedEyebrow className="text-[#D4A024]">Our Process</AnimatedEyebrow>
-          <h2 className="type-section mt-3 font-semibold text-[#293F43]">
+          <AnimatedEyebrow className="text-[#D9773D]">Our Process</AnimatedEyebrow>
+          <h2 className="type-section mt-3 font-semibold text-[#1B3A66]">
             <MaskText>From farm sourcing to</MaskText>
             <MaskText delay={0.08} className="italic font-normal">
               business supply.
@@ -495,10 +495,10 @@ export function OurProcessSection() {
             {HERITAGE_PROCESS_STEPS.map((step) => (
               <StaggerItem key={step.num} className="relative">
                 <div className="relative z-10 inline-flex items-baseline gap-2.5 bg-[#F8F8F4] pr-4">
-                  <span className="font-[var(--font-manrope)] text-3xl font-semibold text-[#293F43]">
+                  <span className="font-[var(--font-manrope)] text-3xl font-semibold text-[#1B3A66]">
                     {step.num}
                   </span>
-                  <span className="type-label text-[#D4A024]">
+                  <span className="type-label text-[#D9773D]">
                     &mdash; {step.label}
                   </span>
                 </div>
@@ -520,8 +520,8 @@ export function WhoWeServeSection() {
     <section className="border-t border-[#E9EAE4] bg-[#E9EAE4]/45 py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <AnimatedEyebrow className="text-[#D4A024]">Who We Serve</AnimatedEyebrow>
-          <h2 className="type-section mt-3 font-semibold text-[#293F43]">
+          <AnimatedEyebrow className="text-[#D9773D]">Who We Serve</AnimatedEyebrow>
+          <h2 className="type-section mt-3 font-semibold text-[#1B3A66]">
             <MaskText>Supporting the businesses behind</MaskText>
             <MaskText delay={0.08} className="italic font-normal">
               India&apos;s spice industry.
@@ -529,16 +529,16 @@ export function WhoWeServeSection() {
           </h2>
         </Reveal>
 
-        <StaggerContainer className="mt-12 grid gap-x-10 gap-y-8 border-t border-[#293F43]/15 pt-10 sm:grid-cols-2 lg:grid-cols-4">
+        <StaggerContainer className="mt-12 grid gap-x-10 gap-y-8 border-t border-[#1B3A66]/15 pt-10 sm:grid-cols-2 lg:grid-cols-4">
           {WHO_WE_SERVE.map((item, idx) => (
             <StaggerItem
               key={item.title}
-              className="border-b border-[#293F43]/10 pb-6"
+              className="border-b border-[#1B3A66]/10 pb-6"
             >
-              <span className="type-label text-[10.5px] text-[#D4A024]">
+              <span className="type-label text-[10.5px] text-[#D9773D]">
                 0{idx + 1}
               </span>
-              <h3 className="mt-2 font-serif text-2xl font-semibold text-[#293F43]">
+              <h3 className="mt-2 font-serif text-2xl font-semibold text-[#1B3A66]">
                 {item.title}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-[#282923]/75">
@@ -547,11 +547,11 @@ export function WhoWeServeSection() {
             </StaggerItem>
           ))}
 
-          <StaggerItem className="border-b border-[#D4A024]/40 pb-6">
-            <span className="type-label text-[10.5px] text-[#596B54]">
+          <StaggerItem className="border-b border-[#D9773D]/40 pb-6">
+            <span className="type-label text-[10.5px] text-[#1B3A66]">
               Domestic Scope
             </span>
-            <h3 className="mt-2 font-serif text-2xl font-semibold text-[#293F43]">
+            <h3 className="mt-2 font-serif text-2xl font-semibold text-[#1B3A66]">
               India-Based Supply
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-[#282923]/80">

@@ -41,7 +41,7 @@ export function ProductsCatalogClient({
       <div className="border border-[#E9EAE4] bg-white p-6 lg:p-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
           <div>
-            <p className="type-label text-[#D4A024]">Filter by Category</p>
+            <p className="type-label text-[#D9773D]">Filter by Category</p>
             <div className="mt-3 flex flex-wrap gap-2">
               {FILTERS.map((filter) => {
                 const isActive = activeFilter === filter;
@@ -52,8 +52,8 @@ export function ProductsCatalogClient({
                     onClick={() => setActiveFilter(filter)}
                     className={`type-btn border px-4 py-2 transition-colors ${
                       isActive
-                        ? "border-[#293F43] bg-[#293F43] text-[#F8F8F4]"
-                        : "border-[#E9EAE4] bg-[#F8F8F4] text-[#282923] hover:border-[#D4A024]"
+                        ? "border-[#1B3A66] bg-[#1B3A66] text-[#F8F8F4]"
+                        : "border-[#E9EAE4] bg-[#F8F8F4] text-[#282923] hover:border-[#D9773D]"
                     }`}
                   >
                     {filter}
@@ -64,7 +64,7 @@ export function ProductsCatalogClient({
           </div>
 
           <div className="border-t border-[#E9EAE4] pt-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
-            <p className="type-label text-[#293F43]">
+            <p className="type-label text-[#1B3A66]">
               Turmeric Powder Curcumin Spec
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
@@ -77,8 +77,8 @@ export function ProductsCatalogClient({
                     onClick={() => setSelectedCurcumin(spec.percentage)}
                     className={`font-[var(--font-manrope)] inline-flex items-center gap-1.5 border px-3.5 py-2 text-xs font-medium transition-colors ${
                       isSelected
-                        ? "border-[#D4A94E] bg-[#D4A94E] text-[#282923]"
-                        : "border-[#E9EAE4] bg-[#F8F8F4] text-[#293F43] hover:border-[#D4A94E]"
+                        ? "border-[#E8935C] bg-[#E8935C] text-[#282923]"
+                        : "border-[#E9EAE4] bg-[#F8F8F4] text-[#1B3A66] hover:border-[#E8935C]"
                     }`}
                   >
                     {isSelected && <Check className="h-3.5 w-3.5" />}
@@ -111,7 +111,7 @@ export function ProductsCatalogClient({
               key={product.id}
               className={`grid border bg-white lg:grid-cols-12 ${
                 isHighlighted
-                  ? "border-[#D4A024] ring-1 ring-[#D4A024]"
+                  ? "border-[#D9773D] ring-1 ring-[#D9773D]"
                   : "border-[#E9EAE4]"
               }`}
             >
@@ -127,17 +127,17 @@ export function ProductsCatalogClient({
               <div className="flex flex-col justify-between p-7 lg:col-span-7 lg:p-10">
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="type-label text-[#D4A024]">
+                    <span className="type-label text-[#D9773D]">
                       {product.code} &mdash; {product.category}
                     </span>
                     {product.supportsCurcuminSpec && (
-                      <span className="type-label border border-[#E9EAE4] bg-[#F8F8F4] px-3 py-1 text-[10px] text-[#293F43]">
+                      <span className="type-label border border-[#E9EAE4] bg-[#F8F8F4] px-3 py-1 text-[10px] text-[#1B3A66]">
                         Selected: {selectedCurcumin} Curcumin
                       </span>
                     )}
                   </div>
 
-                  <h2 className="type-subheading mt-2 font-semibold text-[#293F43]">
+                  <h2 className="type-subheading mt-2 font-semibold text-[#1B3A66]">
                     {product.name}
                   </h2>
 
@@ -147,14 +147,14 @@ export function ProductsCatalogClient({
 
                   {product.availableSpecs && (
                     <div className="mt-5">
-                      <p className="type-label text-[10.5px] text-[#D4A024]">
+                      <p className="type-label text-[10.5px] text-[#D9773D]">
                         Available Curcumin Specifications
                       </p>
                       <div className="mt-2 flex flex-wrap gap-2">
                         {product.availableSpecs.map((spec) => (
                           <span
                             key={spec}
-                            className="font-[var(--font-manrope)] border border-[#E9EAE4] bg-[#F8F8F4] px-2.5 py-1 text-xs font-medium text-[#293F43]"
+                            className="font-[var(--font-manrope)] border border-[#E9EAE4] bg-[#F8F8F4] px-2.5 py-1 text-xs font-medium text-[#1B3A66]"
                           >
                             {spec}
                           </span>
@@ -164,13 +164,13 @@ export function ProductsCatalogClient({
                   )}
 
                   <div className="mt-5">
-                    <p className="type-label text-[10.5px] text-[#D4A024]">
+                    <p className="type-label text-[10.5px] text-[#D9773D]">
                       Business Applications
                     </p>
                     <ul className="mt-2 grid gap-1.5 text-sm text-[#282923]/75 sm:grid-cols-2">
                       {product.applications.map((app) => (
                         <li key={app} className="flex items-center gap-2">
-                          <span className="h-1 w-1 bg-[#D4A94E]" />
+                          <span className="h-1 w-1 bg-[#E8935C]" />
                           <span>{app}</span>
                         </li>
                       ))}
@@ -181,7 +181,7 @@ export function ProductsCatalogClient({
                 <div className="mt-8 flex flex-col gap-3 border-t border-[#E9EAE4] pt-6 sm:flex-row">
                   <Link
                     href={contactHref}
-                    className="type-btn inline-flex h-11 flex-1 items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D4A024]"
+                    className="type-btn inline-flex h-11 flex-1 items-center justify-center gap-2 bg-[#1B3A66] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D9773D]"
                   >
                     <span>Enquire About {product.name}</span>
                     <span>&rarr;</span>
@@ -195,7 +195,7 @@ export function ProductsCatalogClient({
                     })}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="type-btn inline-flex h-11 items-center justify-center gap-2 border border-[#596B54] px-5 text-[#596B54] transition-colors hover:bg-[#596B54] hover:text-[#F8F8F4]"
+                    className="type-btn inline-flex h-11 items-center justify-center gap-2 border border-[#1B3A66] px-5 text-[#1B3A66] transition-colors hover:bg-[#1B3A66] hover:text-[#F8F8F4]"
                   >
                     <span>WhatsApp Quote</span>
                     <span>&#8599;</span>

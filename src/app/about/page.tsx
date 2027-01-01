@@ -31,8 +31,8 @@ export default function AboutPage() {
       <section className="bg-[#F8F8F4] py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="space-y-5 lg:col-span-5">
-            <p className="type-label text-[#D4A024]">01 / Business Focus</p>
-            <h2 className="type-subheading font-semibold text-[#293F43]">
+            <p className="type-label text-[#D9773D]">01 / Business Focus</p>
+            <h2 className="type-subheading font-semibold text-[#1B3A66]">
               Turmeric Sourcing &amp; Buyer-Aligned Processing
             </h2>
             <p className="text-base leading-relaxed text-[#282923]/80">
@@ -64,12 +64,12 @@ export default function AboutPage() {
 
       <section className="border-t border-[#E9EAE4] bg-[#E9EAE4]/45 py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-10 border-t border-[#293F43]/15 pt-10 lg:grid-cols-3">
+          <div className="grid gap-10 border-t border-[#1B3A66]/15 pt-10 lg:grid-cols-3">
             <div>
-              <span className="font-serif text-2xl font-bold text-[#D4A024]">
+              <span className="font-serif text-2xl font-bold text-[#D9773D]">
                 01
               </span>
-              <h3 className="mt-3 font-serif text-2xl font-bold text-[#293F43]">
+              <h3 className="mt-3 font-serif text-2xl font-bold text-[#1B3A66]">
                 Farmer Sourcing
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#282923]/75">
@@ -81,10 +81,10 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <span className="font-serif text-2xl font-bold text-[#D4A024]">
+              <span className="font-serif text-2xl font-bold text-[#D9773D]">
                 02
               </span>
-              <h3 className="mt-3 font-serif text-2xl font-bold text-[#293F43]">
+              <h3 className="mt-3 font-serif text-2xl font-bold text-[#1B3A66]">
                 Processing Approach
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#282923]/75">
@@ -95,10 +95,10 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <span className="font-serif text-2xl font-bold text-[#D4A024]">
+              <span className="font-serif text-2xl font-bold text-[#D9773D]">
                 03
               </span>
-              <h3 className="mt-3 font-serif text-2xl font-bold text-[#293F43]">
+              <h3 className="mt-3 font-serif text-2xl font-bold text-[#1B3A66]">
                 Domestic Supply Model
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#282923]/75">
@@ -112,7 +112,7 @@ export default function AboutPage() {
 
           <div className="mt-12 flex flex-col items-start justify-between gap-6 border border-[#E9EAE4] bg-white p-8 sm:flex-row sm:items-center lg:p-10">
             <div>
-              <h3 className="font-serif text-2xl font-bold text-[#293F43]">
+              <h3 className="font-serif text-2xl font-bold text-[#1B3A66]">
                 Discuss your bulk turmeric requirements
               </h3>
               <p className="mt-1 text-sm text-[#282923]/75">
@@ -124,7 +124,7 @@ export default function AboutPage() {
               <Link
                 href="/contact"
                 data-cursor="button"
-                className="type-btn inline-flex h-11 items-center gap-2 bg-[#293F43] px-6 text-[#F8F8F4] hover:bg-[#D4A024]"
+                className="type-btn inline-flex h-11 items-center gap-2 bg-[#1B3A66] px-6 text-[#F8F8F4] hover:bg-[#D9773D]"
               >
                 <span>Contact VSS</span>
                 <span>&rarr;</span>
@@ -133,7 +133,7 @@ export default function AboutPage() {
                 href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="type-btn inline-flex h-11 items-center gap-2 border border-[#293F43]/30 px-6 text-[#293F43] hover:border-[#D4A024] hover:text-[#D4A024]"
+                className="type-btn inline-flex h-11 items-center gap-2 border border-[#1B3A66]/30 px-6 text-[#1B3A66] hover:border-[#D9773D] hover:text-[#D9773D]"
               >
                 <span>WhatsApp</span>
                 <span>&#8599;</span>

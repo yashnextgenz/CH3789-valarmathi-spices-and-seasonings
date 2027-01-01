@@ -2,7 +2,7 @@ import React from "react";
 
 export function TurmericBotanicalIllustration({
   className = "",
-  strokeColor = "#596B54",
+  strokeColor = "#1B3A66",
 }: {
   className?: string;
   strokeColor?: string;
@@ -87,18 +87,18 @@ export function BlockPrintDivider({
       className={`flex items-center gap-3 ${className}`}
       aria-hidden="true"
     >
-      <span className="h-px w-8 bg-[#D4A024]/55" />
+      <span className="h-px w-8 bg-[#D9773D]/55" />
       <svg
         viewBox="0 0 20 20"
         fill="none"
-        className="h-3 w-3 text-[#D4A024]"
+        className="h-3 w-3 text-[#D9773D]"
       >
         <path
           d="M10 2L13 7L18 10L13 13L10 18L7 13L2 10L7 7L10 2Z"
           stroke="currentColor"
           strokeWidth="1.25"
         />
-        <circle cx="10" cy="10" r="1.5" fill="#D4A94E" />
+        <circle cx="10" cy="10" r="1.5" fill="#E8935C" />
       </svg>
       <span className="h-px flex-1 bg-[#E9EAE4]" />
     </div>

@@ -26,7 +26,7 @@ export function FloatingWidgets() {
             exit={{ opacity: 0, y: 8 }}
             transition={{ duration: 0.2 }}
             aria-label="Back to top"
-            className="flex h-10 w-10 items-center justify-center border border-[#E9EAE4] bg-[#F8F8F4] text-[#293F43] shadow-sm transition-colors hover:bg-[#293F43] hover:text-[#F8F8F4]"
+            className="flex h-10 w-10 items-center justify-center border border-[#E9EAE4] bg-[#F8F8F4] text-[#1B3A66] shadow-sm transition-colors hover:bg-[#1B3A66] hover:text-[#F8F8F4]"
           >
             <ArrowUp className="h-4 w-4" />
           </motion.button>
@@ -38,9 +38,9 @@ export function FloatingWidgets() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with VSS on WhatsApp"
-        className="flex items-center gap-2 border border-[#D4A94E]/60 bg-[#293F43] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.12em] text-[#F8F8F4] shadow-md transition-colors hover:bg-[#D4A024] hover:border-[#D4A024]"
+        className="flex items-center gap-2 border border-[#E8935C]/60 bg-[#1B3A66] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.12em] text-[#F8F8F4] shadow-md transition-colors hover:bg-[#D9773D] hover:border-[#D9773D]"
       >
-        <MessageCircle className="h-4 w-4 text-[#D4A94E]" />
+        <MessageCircle className="h-4 w-4 text-[#E8935C]" />
         <span className="hidden sm:inline">WhatsApp</span>
       </a>
     </div>
