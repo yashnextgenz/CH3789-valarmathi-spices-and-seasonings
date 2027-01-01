@@ -15,36 +15,24 @@ export function VssMonogram({
   className?: string;
 }) {
   const isLight = variant === "light";
-  const primaryColor = isLight ? "#F8F8F4" : "#293F43";
-  const accentColor = isLight ? "#D4A024" : "#D4A024";
+  const primaryColor = isLight ? "#F8F8F4" : "#1B3A66";
+  const accentColor = "#D9773D";
 
   return (
     <svg
-      viewBox="0 0 104 62"
+      viewBox="78 64 1394 682"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       aria-hidden="true"
     >
       <path
-        d="M11 9L24.5 47.5C26 51.8 31.5 51.8 33 47.5L42.5 18C44.5 11.8 49 10.5 54 11.5C50 15.5 51.5 21 57.5 24.5L64.5 28.5C70 31.8 71.5 39 67.5 45C63.5 51 54 52 47.5 47.5C44.5 45.5 42.5 42.5 41.8 39"
-        stroke={primaryColor}
-        strokeWidth="7.6"
-        strokeLinecap="butt"
-        strokeLinejoin="round"
+        d="M88 74H187L325 590C337 625 352 645 388 645C425 645 444 625 455 590L550 190C567 115 610 77 680 77H815C778 135 795 235 868 268C985 300 1085 375 1097 520C1110 590 1160 633 1228 633C1305 633 1367 572 1367 497C1367 430 1318 372 1240 370L1313 293C1400 322 1462 405 1462 510C1462 632 1365 727 1235 727C1160 727 1098 700 1052 644C1005 700 945 731 868 731C770 731 690 670 653 576L729 502C735 580 790 635 868 635C945 635 1003 575 1003 500C1003 430 955 380 880 360C790 340 715 280 700 165C665 168 650 190 640 235L548 610C528 690 470 735 390 735C310 735 258 690 240 620Z"
+        fill={primaryColor}
       />
       <path
-        d="M66.5 44.5C70.5 50.5 79 52 85.5 48C92 44 93.5 35.5 88.5 29.5C86.2 26.8 83 25 79.5 23.5"
-        stroke={primaryColor}
-        strokeWidth="7.6"
-        strokeLinecap="butt"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M71.5 9C71.2 15.5 74.2 20.5 80.5 23"
-        stroke={accentColor}
-        strokeWidth="7.6"
-        strokeLinecap="butt"
+        d="M1077 74H1174C1130 150 1175 270 1281 288L1216 358C1100 310 1035 200 1077 74Z"
+        fill={accentColor}
       />
     </svg>
   );
@@ -81,15 +69,13 @@ export function VssLogo({
       <div className="flex flex-col leading-none">
         <span
           className={`font-serif text-lg font-semibold tracking-[0.08em] sm:text-[1.25rem] ${
-            isLight ? "text-[#F8F8F4]" : "text-[#293F43]"
+            isLight ? "text-[#F8F8F4]" : "text-[#1B3A66]"
           }`}
         >
           VALARMATHI
         </span>
         <span
-          className={`mt-1 font-[var(--font-manrope)] text-[8px] font-semibold uppercase tracking-[0.16em] sm:text-[9.5px] sm:tracking-[0.18em] ${
-            isLight ? "text-[#D4A024]" : "text-[#9E7210]"
-          }`}
+          className="mt-1 font-[var(--font-manrope)] text-[8px] font-semibold uppercase tracking-[0.16em] text-[#D9773D] sm:text-[9.5px] sm:tracking-[0.18em]"
         >
           SPICES AND SEASONINGS
         </span>

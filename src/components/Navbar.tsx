@@ -33,9 +33,9 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b border-[#E9EAE4] transition-all duration-300 ${scrolled
-        ? "bg-[#F8F8F4]/95 py-2.5 backdrop-blur-md"
-        : "bg-[#F8F8F4] py-3.5"
+      className={`fixed inset-x-0 top-0 z-50 border-b border-white/10 transition-all duration-300 ${scrolled
+        ? "bg-[#1B3A66]/95 py-2.5 backdrop-blur-md"
+        : "bg-[#1B3A66] py-3.5"
         }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
@@ -44,7 +44,7 @@ export function Navbar() {
           className="shrink-0 focus:outline-none"
           aria-label="Valarmathi Spices and Seasonings Home"
         >
-          <VssLogo variant="dark" compactOnMobile />
+          <VssLogo variant="light" compactOnMobile />
         </Link>
 
         <nav
@@ -62,15 +62,15 @@ export function Navbar() {
                 key={link.href}
                 href={link.href}
                 className={`type-nav relative py-1.5 transition-colors ${isActive
-                  ? "text-[#293F43]"
-                  : "text-[#282923]/65 hover:text-[#293F43]"
+                  ? "text-[#F8F8F4]"
+                  : "text-[#F8F8F4]/65 hover:text-[#F8F8F4]"
                   }`}
               >
                 {link.label}
                 {isActive && (
                   <motion.span
                     layoutId="indigo-nav-underline"
-                    className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#D4A024]"
+                    className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#D9773D]"
                     transition={{ type: "spring", stiffness: 360, damping: 30 }}
                   />
                 )}
@@ -83,7 +83,7 @@ export function Navbar() {
           <Link
             href={pathname === "/" ? "/#enquiry-form" : "/contact"}
             data-cursor="button"
-            className="type-btn group inline-flex h-10 items-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D4A024]"
+            className="type-btn group inline-flex h-10 items-center gap-2 bg-[#D9773D] px-5 text-[#F8F8F4] transition-colors hover:bg-[#F8F8F4] hover:text-[#1B3A66]"
           >
             <span>Get a Bulk Quote</span>
             <span
@@ -99,7 +99,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-9 w-9 items-center justify-center border border-[#E9EAE4] text-[#293F43] transition-colors hover:border-[#D4A024] hover:text-[#D4A024] focus:outline-none"
+            className="inline-flex h-9 w-9 items-center justify-center border border-white/20 text-[#F8F8F4] transition-colors hover:border-[#D9773D] hover:text-[#D9773D] focus:outline-none"
             aria-expanded={mobileOpen}
             aria-label="Toggle navigation menu"
           >
@@ -115,7 +115,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: "easeInOut" }}
-            className="overflow-hidden border-t border-[#E9EAE4] bg-[#F8F8F4] lg:hidden"
+            className="overflow-hidden border-t border-white/10 bg-[#1B3A66] lg:hidden"
           >
             <div className="space-y-1 px-4 pb-6 pt-3">
               {NAV_LINKS.map((link) => {
@@ -128,7 +128,7 @@ export function Navbar() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`type-nav block border-b border-[#E9EAE4] py-3 text-[15px] ${isActive ? "text-[#D4A024]" : "text-[#282923]"
+                    className={`type-nav block border-b border-white/10 py-3 text-[15px] ${isActive ? "text-[#D9773D]" : "text-[#F8F8F4]"
                       }`}
                   >
                     {link.label}
@@ -139,10 +139,10 @@ export function Navbar() {
               <div className="pt-4">
                 <Link
                   href={pathname === "/" ? "/#enquiry-form" : "/contact"}
-                  className="type-btn flex h-11 w-full items-center justify-center gap-2 bg-[#293F43] px-5 text-[#F8F8F4] transition-colors hover:bg-[#D4A024]"
+                  className="type-btn flex h-11 w-full items-center justify-center gap-2 bg-[#D9773D] px-5 text-[#F8F8F4] transition-colors hover:bg-[#F8F8F4] hover:text-[#1B3A66]"
                 >
                   <span>Get a Bulk Quote</span>
-                  <span aria-hidden="true" className="text-[#D4A94E]">
+                  <span aria-hidden="true">
                     &rarr;
                   </span>
                 </Link>
