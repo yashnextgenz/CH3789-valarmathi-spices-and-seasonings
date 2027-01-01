@@ -7,7 +7,7 @@ import { PageHero } from "@/components/PageHero";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Explore VSS turmeric products: IPM Turmeric Powder, Conventional Turmeric Powder (1.5%–3.5% curcumin), Curcumin Powder, Polished Turmeric, Mother Turmeric, and Raw Turmeric.",
+    "Explore VSS turmeric products: IPM Turmeric Powder, Conventional Turmeric Powder (1.5%–3.5% curcumin), Curcumin Powder, Polished Turmeric, Mother Turmeric, Raw Turmeric, Organic Turmeric Powder, and Organic Turmeric.",
   alternates: { canonical: "/products" },
 };
 

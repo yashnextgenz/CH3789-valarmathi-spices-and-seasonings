@@ -43,7 +43,8 @@ export default function AboutPage() {
             <p className="text-base leading-relaxed text-[#282923]/80">
               Alongside turmeric powder, we supply Curcumin Powder as a separate
               product category, as well as Polished Turmeric, Mother Turmeric,
-              and Raw Turmeric for wholesalers, processors, and manufacturers.
+              Raw Turmeric, Organic Turmeric, and Organic Turmeric Powder for
+              wholesalers, processors, and manufacturers.
             </p>
           </div>
 

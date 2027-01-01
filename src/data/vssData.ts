@@ -170,6 +170,45 @@ export const PRODUCTS: ProductItem[] = [
       "Bulk Agricultural Trade",
     ],
   },
+  {
+    id: "organic-turmeric-powder",
+    code: "07",
+    name: "Organic Turmeric Powder",
+    category: "Turmeric Powder",
+    shortDescription:
+      "Turmeric powder ground from organic turmeric for bulk business requirements, subject to applicable certification and documentation.",
+    detailedDescription:
+      "Ground from organic turmeric for spice brands, food processors, and India-based exporters building organic product lines. Specifications, quantity, and applicable organic certification documents are agreed with each buyer before supply.",
+    image: "/images/bulk-supply-banner.jpg",
+    imageAlt:
+      "Golden-orange turmeric powder spread across a dark surface beside fresh turmeric rhizomes",
+    supportsCurcuminSpec: false,
+    applications: [
+      "Organic Spice & Masala Brands",
+      "Organic Food Processing",
+      "Private Label Organic Ranges",
+      "India-Based Exporter Procurement",
+    ],
+  },
+  {
+    id: "organic-turmeric",
+    code: "08",
+    name: "Organic Turmeric",
+    category: "Raw Turmeric",
+    shortDescription:
+      "Whole organic turmeric for processors, millers, and traders, subject to applicable certification and documentation.",
+    detailedDescription:
+      "Whole organic turmeric supplied in bulk to processors, spice millers, and wholesale buyers who grind or process in-house. Quantity, form, and applicable organic certification documents are agreed with each buyer before supply.",
+    image: "/images/sourcing-farm.jpg",
+    imageAlt:
+      "Farmer holding freshly harvested turmeric rhizomes over a cane basket in a green turmeric field",
+    supportsCurcuminSpec: false,
+    applications: [
+      "In-House Organic Grinding & Milling",
+      "Organic Ingredient Wholesale",
+      "Exporter Raw Material Sourcing",
+    ],
+  },
 ];
 
 export const CURCUMIN_SPECIFICATIONS = [
@@ -305,7 +344,7 @@ export const FAQ_ITEMS = [
   {
     question: "What turmeric products does VSS supply?",
     answer:
-      "Valarmathi Spices and Seasonings (VSS) supplies IPM Turmeric Powder, Conventional Turmeric Powder, Curcumin Powder (as a separate product category), Polished Turmeric, Mother Turmeric, and Raw Turmeric for B2B buyers.",
+      "Valarmathi Spices and Seasonings (VSS) supplies IPM Turmeric Powder, Conventional Turmeric Powder, Curcumin Powder (as a separate product category), Polished Turmeric, Mother Turmeric, Raw Turmeric, Organic Turmeric Powder, and Organic Turmeric for B2B buyers.",
   },
   {
     question: "Do you offer both IPM and conventional turmeric powder?",

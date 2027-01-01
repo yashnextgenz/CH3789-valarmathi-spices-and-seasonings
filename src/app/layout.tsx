@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: "%s | Valarmathi Spices and Seasonings (VSS)",
   },
   description:
-    "Valarmathi Spices and Seasonings (VSS) sources polished turmeric directly from farmers and supplies IPM Turmeric Powder, Conventional Turmeric Powder (1.5%–3.5% curcumin), Curcumin Powder, and Raw Turmeric to B2B buyers across India.",
+    "Valarmathi Spices and Seasonings (VSS) sources polished turmeric directly from farmers and supplies IPM Turmeric Powder, Conventional Turmeric Powder (1.5%–3.5% curcumin), Curcumin Powder, Raw Turmeric, and Organic Turmeric to B2B buyers across India.",
   keywords: [
     "Turmeric Powder Supplier India",
     "IPM Turmeric Powder Supplier",
@@ -47,6 +47,8 @@ export const metadata: Metadata = {
     "Bulk Turmeric Powder Supplier",
     "Curcumin Powder Supplier",
     "Polished Turmeric Supplier",
+    "Organic Turmeric Supplier",
+    "Organic Turmeric Powder Supplier",
     "Turmeric Powder for Manufacturers",
     "Turmeric Wholesale Supplier Tamil Nadu",
   ],
